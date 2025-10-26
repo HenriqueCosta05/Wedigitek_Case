@@ -1,1 +1,1 @@
-export { default as LoaderComponent } from './Loader/Loader'
+export { default as LoaderComponent } from './shared/Loader/Loader'
