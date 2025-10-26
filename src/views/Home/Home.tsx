@@ -1,5 +1,7 @@
+import { HeaderComponent } from '../../components'
+
 const Home = () => {
-    return
+    return <HeaderComponent />
 }
 
 export default Home

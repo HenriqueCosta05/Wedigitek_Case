@@ -1,0 +1,14 @@
+{
+    "components": {
+        "header": {
+            "placeholder": "Search for restaurants, cuisines, or dishes...",
+            "title": "Welcome to WeFood",
+            "subtitle": "Find the best restaurants around you"
+        },
+        "footer": {
+            "contact": "Contact Us",
+            "privacy": "Privacy Policy",
+            "terms": "Terms of Service"
+        }
+    }
+}

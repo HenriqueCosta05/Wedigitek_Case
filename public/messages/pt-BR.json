@@ -1,0 +1,14 @@
+{
+    "components": {
+        "header": {
+            "placeholder": "Buscar restaurantes, receitas ou pratos...",
+            "title": "Bem-vindo ao WeFood",
+            "subtitle": "Encontre os melhores restaurantes ao seu redor!"
+        },
+        "footer": {
+            "contact": "Entre em Contato",
+            "privacy": "Política de Privacidade",
+            "terms": "Termos de Serviço"
+        }
+    }
+}
