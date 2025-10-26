@@ -1,7 +1,12 @@
-import { HeaderComponent } from '../../components'
+import { FilterBar, HeaderComponent } from '../../components'
 
 const Home = () => {
-    return <HeaderComponent />
+    return (
+        <div>
+            <HeaderComponent />
+            <FilterBar />
+        </div>
+    )
 }
 
 export default Home

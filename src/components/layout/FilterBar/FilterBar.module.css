@@ -1,0 +1,52 @@
+.filterbar {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    overflow-x: auto;
+}
+
+.filterbar__label {
+    font-weight: 600;
+    color: var(--text);
+    margin-right: 0.5rem;
+}
+
+.filterbar__button {
+    padding: 0.5rem;
+    border: none;
+    background-color: var(--secondary);
+    color: #fff;
+    font-size: 1rem;
+    min-width: 150px;
+    cursor: pointer;
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+.filterbar__button:hover {
+    opacity: 0.75;
+    transition: all 0.3s ease;
+}
+
+@media (max-width: 768px) {
+    .filterbar {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        justify-content: flex-start;
+        align-items: normal;
+    }
+
+    .filterbar__button {
+        width: 100%;
+        padding: 0.25rem;
+    }
+
+    .filterbar__label {
+        flex-shrink: 0;
+        margin: auto;
+    }
+}

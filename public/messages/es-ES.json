@@ -3,12 +3,27 @@
         "header": {
             "placeholder": "Buscar restaurantes, cocinas o platos...",
             "title": "Bienvenido a WeFood",
-            "subtitle": "Encuentra los mejores restaurantes a tu alrededor"
+            "subtitle": "Encuentra los mejores restaurantes a tu alrededor",
+            "ariaLabel": {
+                "wrapper": "Sección de encabezado",
+                "searchInput": "Campo de búsqueda para restaurantes, cocinas o platos",
+                "menuToggleLabel": "Alternar menú de navegación"
+            }
         },
         "footer": {
             "contact": "Contáctanos",
             "privacy": "Política de Privacidad",
             "terms": "Términos de Servicio"
+        },
+        "filterBar": {
+            "filterBy": "Filtrar por:",
+            "filters": {
+                "all": "Todos",
+                "cuisine": "Cocina",
+                "subscribed": "Suscrito a WeFood",
+                "location": "Ubicación",
+                "favorites": "Favoritos"
+            }
         }
     }
 }

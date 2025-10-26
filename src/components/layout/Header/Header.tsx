@@ -19,7 +19,7 @@ const HeaderComponent = () => {
                 {t('components.header.subtitle')}
             </p>
             <Group
-                aria-label={t('ariaLabel.searchbarGroup')}
+                aria-label={t('components.header.ariaLabel.searchInput')}
                 className={headerStyles.header__searchbar_group}
             >
                 <Group className={headerStyles.header__searchbar}>
@@ -33,11 +33,14 @@ const HeaderComponent = () => {
                     <Input
                         className={headerStyles.header__searchbar_input}
                         placeholder={t('components.header.placeholder')}
+                        aria-placeholder={t('components.header.placeholder')}
                     />
                 </Group>
                 <Button
                     className={headerStyles.header__toggle}
-                    aria-label={t('menuToggleLabel')}
+                    aria-label={t(
+                        'components.header.ariaLabel.menuToggleLabel'
+                    )}
                 >
                     <Icon
                         icon="mdi:menu"

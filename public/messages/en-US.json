@@ -3,12 +3,27 @@
         "header": {
             "placeholder": "Search for restaurants, cuisines, or dishes...",
             "title": "Welcome to WeFood",
-            "subtitle": "Find the best restaurants around you"
+            "subtitle": "Find the best restaurants around you",
+            "ariaLabel": {
+                "wrapper": "Header section",
+                "searchInput": "Search input for restaurants, cuisines, or dishes",
+                "menuToggleLabel": "Toggle navigation menu"
+            }
         },
         "footer": {
             "contact": "Contact Us",
             "privacy": "Privacy Policy",
             "terms": "Terms of Service"
+        },
+        "filterBar": {
+            "filterBy": "Filter by:",
+            "filters": {
+                "all": "All",
+                "cuisine": "Cuisine",
+                "location": "Location",
+                "favorites": "Favorites",
+                "subscribed": "Subscribed"
+            }
         }
     }
 }
