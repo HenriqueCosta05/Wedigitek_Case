@@ -1,7 +1,7 @@
 import axios from 'axios'
 
-export const mockAPI = axios.create({
-    baseURL: '/',
+export const weFoodAPI = axios.create({
+    baseURL: 'https://api.wefood.dev/',
     headers: {
         'Content-Type': 'application/json',
     },

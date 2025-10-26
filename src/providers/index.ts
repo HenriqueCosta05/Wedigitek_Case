@@ -1,2 +1,2 @@
-export * from './TodoProvider'
+export * from './RestaurantProvider'
 export * from './AppProvider'

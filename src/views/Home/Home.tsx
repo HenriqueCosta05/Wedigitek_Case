@@ -8,44 +8,48 @@ import {
     TableHeader,
 } from 'react-aria-components'
 import homeStyles from './Home.module.css'
-import { useTodo } from '../../hooks'
+import { useRestaurant } from '../../hooks'
 import { useEffect } from 'react'
-import { mockAPI } from '../../services/API'
-import type { Todo } from '../../@types'
 import { useTranslation } from 'react-i18next'
+import { getRestaurants } from '../../services'
 
 export default function Home() {
-    const { todos, setTodos } = useTodo()
+    const { restaurants, setRestaurants } = useRestaurant()
     const { t } = useTranslation()
+
     useEffect(() => {
-        const fetchTodos = async () => {
-            const response = await mockAPI.get<Todo[]>('/todos.json')
-            setTodos(response.data)
+        const fetchRestaurants = async () => {
+            try {
+                const response = await getRestaurants()
+                setRestaurants(response.docs)
+                console.log('Fetched restaurants:', response.docs)
+            } catch (error) {
+                console.error('Error fetching restaurants:', error)
+            }
         }
-        fetchTodos()
+        fetchRestaurants()
     }, [])
 
     return (
         <Group className={homeStyles.container}>
-            <h1 className={homeStyles.h1}>{t('home.title')}</h1>
-            <p className={homeStyles.paragraph}>{t('home.description')}</p>
-            <Table className={homeStyles.table} aria-labelledby="table-label">
-                <TableHeader className={homeStyles.tableHeader}>
-                    <Column isRowHeader>{t('home.table.id')}</Column>
-                    <Column>{t('home.table.task')}</Column>
-                    <Column>{t('home.table.status')}</Column>
+            <Table aria-label="Restaurants Table" className={homeStyles.table}>
+                <TableHeader>
+                    <Column>{t('table.column.name')}</Column>
                 </TableHeader>
                 <TableBody>
-                    {todos.map((todo) => (
-                        <Row key={todo.id} className={homeStyles.tableRow}>
+                    {restaurants.map((restaurant) => (
+                        <Row
+                            key={restaurant._id}
+                            className={homeStyles.tableRow}
+                        >
                             <Cell className={homeStyles.tableCell}>
-                                {todo.id}
+                                {restaurant._id}
                             </Cell>
                             <Cell className={homeStyles.tableCell}>
-                                {todo.title}
+                                {restaurant.name}
                             </Cell>
                             <Cell className={homeStyles.tableCell}>
-                                {todo.completed ? 'Yes' : 'No'}
+                                {restaurant.enabled}
                             </Cell>
                         </Row>
                     ))}
