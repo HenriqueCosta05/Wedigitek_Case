@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import type { Restaurant } from '../@types'
 import useFavorite from './useFavorite'
+import { useLocale } from '.'
 
 export type FilterType =
     | 'subscribedToWeFood'
@@ -15,9 +16,9 @@ export type FilterType =
  */
 export const useFilter = () => {
     const { getFavorites } = useFavorite()
-    const locale = useTranslation().i18n.language
     const { t } = useTranslation('components.filterBar')
-
+    const { getLocale } = useLocale()
+    const locale = getLocale()
     const filterOptions = [
         {
             label: t('components.filterBar.filters.cuisine'),

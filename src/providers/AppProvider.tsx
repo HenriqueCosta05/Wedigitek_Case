@@ -1,5 +1,9 @@
-import { RestaurantProvider } from '.'
+import { RestaurantProvider, UIProvider } from '.'
 
 export const AppProvider = ({ children }: { children: React.ReactNode }) => {
-    return <RestaurantProvider>{children}</RestaurantProvider>
+    return (
+        <UIProvider>
+            <RestaurantProvider>{children}</RestaurantProvider>
+        </UIProvider>
+    )
 }

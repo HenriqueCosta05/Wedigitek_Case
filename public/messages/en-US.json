@@ -24,6 +24,18 @@
                 "favorites": "Favorites",
                 "subscribed": "Subscribed"
             }
+        },
+        "sidebar": {
+            "title": "Menu",
+            "home": "Home",
+            "profile": "Profile",
+            "settings": "Settings",
+            "logout": "Logout",
+            "ariaLabel": {
+                "sidebar": "Sidebar navigation",
+                "closeButton": "Close sidebar",
+                "selectLanguage": "Select language"
+            }
         }
     }
 }

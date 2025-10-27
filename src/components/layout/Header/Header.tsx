@@ -2,10 +2,11 @@ import { Button, Group, Header, Input } from 'react-aria-components'
 import { Icon } from '@iconify/react'
 import headerStyles from './Header.module.css'
 import { useTranslation } from 'react-i18next'
+import { useUI } from '../../../hooks'
 
 const HeaderComponent = () => {
     const { t } = useTranslation('components.header')
-
+    const { toggleSidebar } = useUI()
     return (
         <Header
             className={headerStyles.header}
@@ -41,6 +42,7 @@ const HeaderComponent = () => {
                     aria-label={t(
                         'components.header.ariaLabel.menuToggleLabel'
                     )}
+                    onClick={toggleSidebar}
                 >
                     <Icon
                         icon="mdi:menu"

@@ -24,6 +24,17 @@
                 "favorites": "Favoritos",
                 "all": "Todos"
             }
+        },
+        "sidebar": {
+            "title": "Menu",
+            "home": "Início",
+            "profile": "Perfil",
+            "settings": "Configurações",
+            "logout": "Sair",
+            "ariaLabel": {
+                "sidebar": "Navegação lateral",
+                "closeButton": "Fechar barra lateral"
+            }
         }
     }
 }

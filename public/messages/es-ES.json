@@ -24,6 +24,17 @@
                 "location": "Ubicación",
                 "favorites": "Favoritos"
             }
+        },
+        "sidebar": {
+            "title": "Menú",
+            "home": "Inicio",
+            "profile": "Perfil",
+            "settings": "Configuración",
+            "logout": "Cerrar sesión",
+            "ariaLabel": {
+                "sidebar": "Navegación lateral",
+                "closeButton": "Cerrar barra lateral"
+            }
         }
     }
 }
