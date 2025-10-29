@@ -52,6 +52,7 @@ export type RestaurantState = {
     currentRestaurantId: string | undefined
     currentPage: number
     totalPages: number
+    hasMore: boolean
 }
 
 export type RestaurantAction =
@@ -59,12 +60,16 @@ export type RestaurantAction =
     | { type: 'SET_CURRENT_RESTAURANT_ID'; payload: string | undefined }
     | { type: 'SET_CURRENT_PAGE'; payload: number }
     | { type: 'SET_TOTAL_PAGES'; payload: number }
+    | { type: 'SET_HAS_MORE'; payload: boolean }
 
 export type RestaurantActionCreators = {
-    setRestaurants: (restaurants: Restaurant[]) => void
+    setRestaurants: (
+        restaurants: Restaurant[] | ((prev: Restaurant[]) => Restaurant[])
+    ) => void
     setCurrentRestaurantId: (id: string | undefined) => void
     setCurrentPage: (page: number) => void
     setTotalPages: (total: number) => void
+    setHasMore: (hasMore: boolean) => void
 }
 
 export type RestaurantContextType = RestaurantState & RestaurantActionCreators

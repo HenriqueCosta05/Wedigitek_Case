@@ -1,11 +1,64 @@
 {
-    "home": {
-        "title": "TODO List",
-        "description": "A simple and clean way to manage your daily tasks.",
-        "table": {
-            "id": "ID",
-            "task": "Task",
-            "status": "Status"
+    "components": {
+        "header": {
+            "placeholder": "Search for restaurants, cuisines, or dishes...",
+            "title": "Welcome to WeFood",
+            "subtitle": "Find the best restaurants around you",
+            "ariaLabel": {
+                "wrapper": "Header section",
+                "searchInput": "Search input for restaurants, cuisines, or dishes",
+                "menuToggleLabel": "Toggle navigation menu"
+            }
+        },
+        "footer": {
+            "contact": "Contact Us",
+            "privacy": "Privacy Policy",
+            "terms": "Terms of Service"
+        },
+        "filterBar": {
+            "filterBy": "Filter by:",
+            "filters": {
+                "all": "All",
+                "cuisine": "Cuisine",
+                "location": "Location",
+                "favorites": "Favorites",
+                "subscribed": "Subscribed"
+            }
+        },
+        "sidebar": {
+            "title": "Menu",
+            "home": "Home",
+            "profile": "Profile",
+            "settings": "Settings",
+            "logout": "Logout",
+            "ariaLabel": {
+                "sidebar": "Sidebar navigation",
+                "closeButton": "Close sidebar",
+                "selectLanguage": "Select language"
+            }
+        },
+        "card": {
+            "viewDetails": "View Details",
+            "favorite": "Add to Favorites",
+            "unfavorite": "Remove from Favorites",
+            "noDescription": "No description available.",
+            "ariaLabel": {
+                "card": "Restaurant card",
+                "favoriteButton": "Toggle favorite status",
+                "isFavorite": "This restaurant is in your favorites. Do you want to remove it?",
+                "notFavorite": "This restaurant is not in your favorites. Do you want to add it?"
+            }
+        },
+        "infiniteScrollList": {
+            "loading": "Loading more items...",
+            "error": "An error occurred while loading items.",
+            "noMoreItems": "No more items to load.",
+            "retry": "Retry",
+            "noItems": "No items found.",
+            "refreshing": "Refreshing...",
+            "ariaLabel": {
+                "infiniteScrollList": "Infinite scroll list"
+            }
         }
     }
 }

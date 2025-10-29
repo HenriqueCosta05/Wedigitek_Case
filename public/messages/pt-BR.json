@@ -1,11 +1,63 @@
 {
-    "home": {
-        "title": "Lista de Tarefas",
-        "description": "Uma forma simples e limpa de gerenciar suas tarefas diárias.",
-        "table": {
-            "id": "ID",
-            "task": "Tarefa",
-            "status": "Status"
+    "components": {
+        "header": {
+            "placeholder": "Buscar restaurantes, receitas ou pratos...",
+            "title": "Bem-vindo ao WeFood",
+            "subtitle": "Encontre os melhores restaurantes ao seu redor!",
+            "ariaLabel": {
+                "wrapper": "Seção de cabeçalho",
+                "searchInput": "Campo de busca para restaurantes, receitas ou pratos",
+                "menuToggleLabel": "Alternar menu de navegação"
+            }
+        },
+        "footer": {
+            "contact": "Entre em Contato",
+            "privacy": "Política de Privacidade",
+            "terms": "Termos de Serviço"
+        },
+        "filterBar": {
+            "filterBy": "Filtrar por:",
+            "filters": {
+                "cuisine": "Culinária",
+                "subscribed": "Inscrito no WeFood",
+                "location": "Localização",
+                "favorites": "Favoritos",
+                "all": "Todos"
+            }
+        },
+        "sidebar": {
+            "title": "Menu",
+            "home": "Início",
+            "profile": "Perfil",
+            "settings": "Configurações",
+            "logout": "Sair",
+            "ariaLabel": {
+                "sidebar": "Navegação lateral",
+                "closeButton": "Fechar barra lateral"
+            }
+        },
+        "card": {
+            "viewDetails": "Ver Detalhes",
+            "favorite": "Adicionar aos Favoritos",
+            "unfavorite": "Remover dos Favoritos",
+            "noDescription": "Nenhuma descrição disponível.",
+            "ariaLabel": {
+                "card": "Cartão de restaurante",
+                "favoriteButton": "Alternar status de favorito",
+                "isFavorite": "Este restaurante está em seus favoritos. Deseja removê-lo?",
+                "notFavorite": "Este restaurante não está em seus favoritos. Deseja adicioná-lo?"
+            }
+        },
+        "infiniteScrollList": {
+            "loading": "Carregando mais itens...",
+            "error": "Ocorreu um erro ao carregar os itens.",
+            "retry": "Tentar Novamente",
+            "noMoreItems": "Não há mais itens para carregar.",
+            "noItems": "Nenhum item encontrado.",
+            "refreshing": "Atualizando...",
+            "ariaLabel": {
+                "infiniteScrollList": "Lista de rolagem infinita"
+            }
         }
     }
 }

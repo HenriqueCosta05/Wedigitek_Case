@@ -7,6 +7,7 @@ const initialRestaurantState: RestaurantState = {
     currentRestaurantId: undefined,
     currentPage: 1,
     totalPages: 1,
+    hasMore: true,
 }
 
 export const reducer = (
@@ -26,6 +27,9 @@ export const reducer = (
         case 'SET_TOTAL_PAGES': {
             return { ...state, totalPages: action.payload }
         }
+        case 'SET_HAS_MORE': {
+            return { ...state, hasMore: action.payload }
+        }
         default: {
             return state
         }
@@ -40,23 +44,66 @@ export const RestaurantProvider = ({
     const [state, dispatch] = useReducer(reducer, initialRestaurantState)
 
     const setRestaurants = useCallback(
-        (restaurants: RestaurantState['restaurants']) => {
-            dispatch({ type: 'SET_RESTAURANTS', payload: restaurants })
+        (
+            restaurants:
+                | RestaurantState['restaurants']
+                | ((
+                      prev: RestaurantState['restaurants']
+                  ) => RestaurantState['restaurants'])
+        ) => {
+            dispatch({
+                type: 'SET_RESTAURANTS',
+                payload:
+                    typeof restaurants === 'function'
+                        ? restaurants(state.restaurants)
+                        : restaurants,
+            })
         },
-        []
+        [state.restaurants]
     )
 
     const setCurrentRestaurantId = useCallback((id: string | undefined) => {
         dispatch({ type: 'SET_CURRENT_RESTAURANT_ID', payload: id })
     }, [])
 
-    const setCurrentPage = useCallback((page: number) => {
-        dispatch({ type: 'SET_CURRENT_PAGE', payload: page })
-    }, [])
+    const setCurrentPage = useCallback(
+        (page: number | ((prev: number) => number)) => {
+            dispatch({
+                type: 'SET_CURRENT_PAGE',
+                payload:
+                    typeof page === 'function'
+                        ? (page as (prev: number) => number)(state.currentPage)
+                        : page,
+            })
+        },
+        [state.currentPage]
+    )
 
-    const setTotalPages = useCallback((total: number) => {
-        dispatch({ type: 'SET_TOTAL_PAGES', payload: total })
-    }, [])
+    const setTotalPages = useCallback(
+        (total: number | ((prev: number) => number)) => {
+            dispatch({
+                type: 'SET_TOTAL_PAGES',
+                payload:
+                    typeof total === 'function'
+                        ? total(state.totalPages)
+                        : total,
+            })
+        },
+        [state.totalPages]
+    )
+
+    const setHasMore = useCallback(
+        (hasMore: boolean | ((prev: boolean) => boolean)) => {
+            dispatch({
+                type: 'SET_HAS_MORE',
+                payload:
+                    typeof hasMore === 'function'
+                        ? hasMore(state.hasMore)
+                        : hasMore,
+            })
+        },
+        [state.hasMore]
+    )
 
     const contextValue = useMemo(
         () => ({
@@ -65,6 +112,7 @@ export const RestaurantProvider = ({
             setCurrentRestaurantId,
             setCurrentPage,
             setTotalPages,
+            setHasMore,
         }),
         [
             state,
@@ -72,6 +120,7 @@ export const RestaurantProvider = ({
             setCurrentRestaurantId,
             setCurrentPage,
             setTotalPages,
+            setHasMore,
         ]
     )
 
