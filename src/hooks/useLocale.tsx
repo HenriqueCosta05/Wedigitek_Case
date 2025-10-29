@@ -14,6 +14,7 @@ export const useLocale = () => {
     const setLocale = (newLocale: string) => {
         i18n.changeLanguage(newLocale)
         localStorage.setItem('i18nextLng', newLocale)
+        globalThis.location.reload()
     }
     return { getLocale, setLocale }
 }

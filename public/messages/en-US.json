@@ -36,6 +36,29 @@
                 "closeButton": "Close sidebar",
                 "selectLanguage": "Select language"
             }
+        },
+        "card": {
+            "viewDetails": "View Details",
+            "favorite": "Add to Favorites",
+            "unfavorite": "Remove from Favorites",
+            "noDescription": "No description available.",
+            "ariaLabel": {
+                "card": "Restaurant card",
+                "favoriteButton": "Toggle favorite status",
+                "isFavorite": "This restaurant is in your favorites. Do you want to remove it?",
+                "notFavorite": "This restaurant is not in your favorites. Do you want to add it?"
+            }
+        },
+        "infiniteScrollList": {
+            "loading": "Loading more items...",
+            "error": "An error occurred while loading items.",
+            "noMoreItems": "No more items to load.",
+            "retry": "Retry",
+            "noItems": "No items found.",
+            "refreshing": "Refreshing...",
+            "ariaLabel": {
+                "infiniteScrollList": "Infinite scroll list"
+            }
         }
     }
 }

@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import type { Restaurant } from '../@types'
 import useFavorite from './useFavorite'
-import { useLocale } from '.'
+import { useLocale, useRestaurant } from '.'
 
 export type FilterType =
     | 'subscribedToWeFood'
@@ -19,6 +19,8 @@ export const useFilter = () => {
     const { t } = useTranslation('components.filterBar')
     const { getLocale } = useLocale()
     const locale = getLocale()
+    const { setRestaurants, restaurants } = useRestaurant()
+
     const filterOptions = [
         {
             label: t('components.filterBar.filters.cuisine'),
@@ -38,30 +40,37 @@ export const useFilter = () => {
         },
     ]
 
-    const applyFilter = (restaurants: Restaurant[], filterType: FilterType) => {
+    const applyFilter = (filterType: FilterType) => {
         switch (filterType) {
             case 'subscribedToWeFood': {
-                return restaurants.filter(
-                    (restaurant) => restaurant.subscriptions?.wefood
+                return setRestaurants(
+                    restaurants.filter(
+                        (restaurant) => restaurant.subscriptions?.wefood
+                    )
                 )
             }
             case 'location': {
-                return restaurants.filter(
-                    (restaurant) => restaurant.languageCode === locale
+                return setRestaurants(
+                    restaurants.filter(
+                        (restaurant) => restaurant.languageCode === locale
+                    )
                 )
             }
             case 'cuisine': {
-                return restaurants.filter(
-                    (restaurant) =>
-                        restaurant.cuisines && restaurant.cuisines.length > 0
+                return setRestaurants((prev) =>
+                    prev.filter(
+                        (restaurant) =>
+                            restaurant.cuisines &&
+                            restaurant.cuisines.length > 0
+                    )
                 )
             }
             case 'favorites': {
-                return restaurants.filter((restaurant) =>
-                    getFavorites().some(
-                        (favorite: Restaurant) =>
-                            favorite._id === restaurant._id
-                    )
+                const favoriteIds = new Set(
+                    getFavorites().map((favorite: Restaurant) => favorite._id)
+                )
+                return setRestaurants((prev) =>
+                    prev.filter((restaurant) => favoriteIds.has(restaurant._id))
                 )
             }
         }

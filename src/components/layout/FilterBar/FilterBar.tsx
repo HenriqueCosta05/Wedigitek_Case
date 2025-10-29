@@ -1,5 +1,5 @@
 import { Button, Group, Label } from 'react-aria-components'
-import { useFilter, useRestaurant } from '../../../hooks'
+import { useFilter } from '../../../hooks'
 import filterbarStyles from './FilterBar.module.css'
 import { useTranslation } from 'react-i18next'
 import type { FilterType } from '../../../hooks/useFilter'
@@ -7,7 +7,6 @@ import type { FilterType } from '../../../hooks/useFilter'
 const FilterBar = () => {
     const { t } = useTranslation('components.filterBar')
     const { filterOptions, applyFilter } = useFilter()
-    const { restaurants } = useRestaurant()
 
     return (
         <Group
@@ -22,9 +21,7 @@ const FilterBar = () => {
                     key={option.value}
                     className={filterbarStyles.filterbar__button}
                     data-value={option.value}
-                    onClick={() =>
-                        applyFilter(restaurants, option.value as FilterType)
-                    }
+                    onClick={() => applyFilter(option.value as FilterType)}
                 >
                     {option.label}
                 </Button>

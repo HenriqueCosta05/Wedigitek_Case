@@ -35,6 +35,29 @@
                 "sidebar": "Navegação lateral",
                 "closeButton": "Fechar barra lateral"
             }
+        },
+        "card": {
+            "viewDetails": "Ver Detalhes",
+            "favorite": "Adicionar aos Favoritos",
+            "unfavorite": "Remover dos Favoritos",
+            "noDescription": "Nenhuma descrição disponível.",
+            "ariaLabel": {
+                "card": "Cartão de restaurante",
+                "favoriteButton": "Alternar status de favorito",
+                "isFavorite": "Este restaurante está em seus favoritos. Deseja removê-lo?",
+                "notFavorite": "Este restaurante não está em seus favoritos. Deseja adicioná-lo?"
+            }
+        },
+        "infiniteScrollList": {
+            "loading": "Carregando mais itens...",
+            "error": "Ocorreu um erro ao carregar os itens.",
+            "retry": "Tentar Novamente",
+            "noMoreItems": "Não há mais itens para carregar.",
+            "noItems": "Nenhum item encontrado.",
+            "refreshing": "Atualizando...",
+            "ariaLabel": {
+                "infiniteScrollList": "Lista de rolagem infinita"
+            }
         }
     }
 }
