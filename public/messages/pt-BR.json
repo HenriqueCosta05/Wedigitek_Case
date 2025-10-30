@@ -33,7 +33,8 @@
             "logout": "Sair",
             "ariaLabel": {
                 "sidebar": "Navegação lateral",
-                "closeButton": "Fechar barra lateral"
+                "closeButton": "Fechar barra lateral",
+                "selectLanguage": "Selecionar idioma"
             }
         },
         "card": {
@@ -57,6 +58,31 @@
             "refreshing": "Atualizando...",
             "ariaLabel": {
                 "infiniteScrollList": "Lista de rolagem infinita"
+            }
+        }
+    },
+    "views": {
+        "restaurant": {
+            "loading": "Carregando restaurante...",
+            "errorTitle": "Ops! Algo deu errado",
+            "fetchError": "Falha ao carregar restaurante",
+            "notFoundTitle": "Restaurante Não Encontrado",
+            "notFound": "O restaurante que você procura não existe.",
+            "backToHome": "Voltar ao Início",
+            "goBack": "Voltar",
+            "back": "Voltar",
+            "noCuisines": "Nenhuma culinária disponível",
+            "noAddress": "Endereço não disponível",
+            "noContact": "Nenhuma informação de contato disponível",
+            "contact": "Informações de Contato",
+            "details": "Detalhes do Restaurante",
+            "status": "Status: Aberto",
+            "cuisines": "Culinárias",
+            "location": "Localização",
+            "ariaLabel": {
+                "restaurantView": "Visualização de detalhes do restaurante",
+                "backButton": "Voltar para a página inicial",
+                "favoriteButton": "Alternar status de favorito"
             }
         }
     }

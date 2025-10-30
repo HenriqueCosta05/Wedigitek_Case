@@ -60,5 +60,30 @@
                 "infiniteScrollList": "Infinite scroll list"
             }
         }
+    },
+    "views": {
+        "restaurant": {
+            "loading": "Loading restaurant...",
+            "errorTitle": "Oops! Something went wrong",
+            "fetchError": "Failed to load restaurant",
+            "notFoundTitle": "Restaurant Not Found",
+            "notFound": "The restaurant you're looking for doesn't exist.",
+            "backToHome": "Back to Home",
+            "goBack": "Go Back",
+            "back": "Back",
+            "noCuisines": "No cuisines available",
+            "noAddress": "Address not available",
+            "noContact": "No contact information available",
+            "contact": "Contact Information",
+            "details": "Restaurant Details",
+            "status": "Status: Open",
+            "cuisines": "Cuisines",
+            "location": "Location",
+            "ariaLabel": {
+                "restaurantView": "Restaurant detail view",
+                "backButton": "Go back to home page",
+                "favoriteButton": "Toggle favorite status"
+            }
+        }
     }
 }

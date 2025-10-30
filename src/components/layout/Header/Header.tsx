@@ -7,6 +7,7 @@ import { useUI } from '../../../hooks'
 const HeaderComponent = () => {
     const { t } = useTranslation('components.header')
     const { toggleSidebar } = useUI()
+
     return (
         <Header
             className={headerStyles.header}

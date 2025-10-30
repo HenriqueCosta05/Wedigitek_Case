@@ -1,0 +1,409 @@
+:root {
+    --background-color: var(--background);
+    --text-primary: var(--text);
+    --text-secondary: var(--text-secondary);
+    --text-tertiary: var(--text-tertiary);
+    --accent-color: var(--secondary);
+    --accent-color-dark: var(--primary);
+    --accent-color-light: var(--info);
+    --border-color: var(--border);
+    --error-color: var(--error);
+}
+
+.backButton {
+    background-color: var(--secondary);
+    border: none;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    margin: 1rem;
+    color: var(--text);
+    border: 2px solid var(--secondary);
+    font-weight: 700;
+}
+
+.restaurantContainer {
+    min-height: 100vh;
+    background-color: var(--background);
+}
+
+.restaurantContent {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.heroSection {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.heroImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.8);
+    transition: transform 0.3s ease;
+}
+
+.heroOverlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.8) 0%,
+        rgba(0, 0, 0, 0.4) 50%,
+        transparent 100%
+    );
+    color: white;
+    padding: 2rem;
+}
+
+.restaurantTitle {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 0 0 0.5rem 0;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.restaurantSubtitle {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    margin: 0;
+    font-weight: 400;
+}
+
+.favoriteButton {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    backdrop-filter: blur(10px);
+}
+
+.favoriteButton:hover {
+    background: rgba(255, 255, 255, 1);
+    transform: scale(1.1);
+}
+
+.favoriteIcon {
+    font-size: 1.5rem;
+    color: #e74c3c;
+}
+
+.contentGrid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+.detailsSection {
+    background: var(--background);
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    border: 1px solid var(--border-color);
+}
+
+.sectionTitle {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 0 0 1.5rem 0;
+    color: var(--text-primary);
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 0.5rem;
+}
+
+.description {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--text-secondary);
+    margin-bottom: 2rem;
+}
+
+.infoGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.infoItem {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem;
+    background: var(--background);
+    border-radius: 12px;
+}
+
+.infoIcon {
+    font-size: 1.25rem;
+    color: var(--accent-color);
+    flex-shrink: 0;
+}
+
+.infoContent {
+    flex: 1;
+}
+
+.infoLabel {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--text-tertiary);
+    margin: 0 0 0.25rem 0;
+}
+
+.infoValue {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.cuisinesContainer {
+    margin: 1.5rem 0;
+}
+
+.cuisinesList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.cuisineTag {
+    background: var(--accent-color-light);
+    color: var(--accent-color);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    border: 1px solid var(--accent-color-light);
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.sidebarCard {
+    background: var(--background);
+    border-radius: 16px;
+    padding: 1.5rem;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.sidebarCard .sectionTitle {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.contactList {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contactItem {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem;
+    background: var(--background-light);
+    border-radius: 8px;
+    text-decoration: none;
+    color: inherit;
+    transition: background-color 0.2s ease;
+}
+
+.contactItem:hover {
+    background: var(--accent-color-light);
+}
+
+.contactIcon {
+    font-size: 1.125rem;
+    color: var(--accent-color);
+}
+
+.contactText {
+    font-size: 0.9rem;
+    color: var(--text-primary);
+}
+
+.locationContent {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.addressText {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: var(--text-secondary);
+}
+
+.hoursItem:last-child {
+    border-bottom: none;
+}
+
+.dayName {
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.dayHours {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}
+
+.loadingContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 400px;
+}
+
+.loadingSkeleton {
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200% 100%;
+    animation: loading 1.5s infinite;
+    border-radius: 8px;
+}
+
+@keyframes loading {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+.errorContainer {
+    text-align: center;
+    padding: 3rem 1rem;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.errorTitle {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--error-color, #e74c3c);
+    margin: 0 0 1rem 0;
+}
+
+.errorMessage {
+    font-size: 1rem;
+    color: var(--text-secondary, #7f8c8d);
+    margin: 0 0 2rem 0;
+}
+
+.retryButton {
+    background: var(--accent-color, #3498db);
+    color: white;
+    border: none;
+    padding: 0.75rem 2rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.retryButton:hover {
+    background: var(--accent-color-dark, #2980b9);
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+    .contentGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .restaurantContent {
+        padding: 1rem;
+    }
+
+    .heroSection {
+        height: 300px;
+    }
+
+    .restaurantTitle {
+        font-size: 2rem;
+    }
+
+    .detailsSection,
+    .sidebarCard {
+        padding: 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .infoGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .heroSection {
+        height: 250px;
+    }
+
+    .restaurantTitle {
+        font-size: 1.75rem;
+    }
+
+    .detailsSection,
+    .sidebarCard {
+        padding: 1rem;
+    }
+
+    .cuisinesList {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .restaurantContent {
+        padding: 0.5rem;
+        gap: 1rem;
+    }
+
+    .heroOverlay {
+        padding: 1rem;
+    }
+
+    .restaurantTitle {
+        font-size: 1.5rem;
+    }
+
+    .restaurantSubtitle {
+        font-size: 1rem;
+    }
+}
