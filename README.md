@@ -39,16 +39,12 @@ Este projeto é uma aplicação web para gerenciamento e visualização de resta
 2. **Instale as dependências:**
 
    ```sh
-   npm install
-   # ou
    yarn
    ```
 
 3. **Inicie o servidor de desenvolvimento:**
 
    ```sh
-   npm run dev
-   # ou
    yarn dev
    ```
 
