@@ -62,7 +62,7 @@ export function InfiniteScrollList<T>({
     }
 
     return (
-        <div>
+        <>
             {loading.refreshing && (
                 <div className={styles.refreshIndicator}>
                     <div className={styles.refreshSpinner} />
@@ -100,6 +100,6 @@ export function InfiniteScrollList<T>({
             {loading.initial && (
                 <SkeletonLoader count={pageSize} height={loadingItemHeight} />
             )}
-        </div>
+        </>
     )
 }

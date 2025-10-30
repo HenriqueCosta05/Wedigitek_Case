@@ -7,10 +7,12 @@ import { InfiniteScrollList } from '../../components/ui/InfiniteScrolList/Infini
 import styles from './Home.module.css'
 import type { Restaurant } from '../../@types'
 import { useTranslation } from 'react-i18next'
+import { useNavigate } from 'react-router'
 
 const Home = () => {
     const { isLoading } = useUI()
     const { t } = useTranslation('components.card')
+    const navigate = useNavigate()
 
     const fetchRestaurants = useCallback(async ({ page }: { page: number }) => {
         try {
@@ -46,6 +48,7 @@ const Home = () => {
                 }
                 imageUrl={restaurant.cuisines[0]?.image.url}
                 location={formatAddress(restaurant)}
+                onClick={() => navigate(`/restaurant/${restaurant._id}`)}
             />
         )
     }, [])

@@ -88,6 +88,9 @@
     justify-content: center;
     transition: all 0.2s ease;
     padding: 0;
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
 }
 
 .header__toggle:hover {
