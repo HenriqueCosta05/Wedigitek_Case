@@ -1,7 +1,7 @@
 import { useState, useEffect, useCallback } from 'react'
 import { useParams, useNavigate } from 'react-router'
 import { Icon } from '@iconify/react'
-import { HeaderComponent, LoaderComponent } from '../../components'
+import { HeaderComponent, LoaderComponent, Sidebar } from '../../components'
 import { useFavorite, useLocale, useUI } from '../../hooks'
 import { getRestaurantById } from '../../services'
 import type { Restaurant as RestaurantType } from '../../@types'
@@ -104,6 +104,7 @@ const Restaurant = () => {
         return (
             <div className={styles.restaurantContainer}>
                 <HeaderComponent />
+                <Sidebar />
                 <div className={styles.loadingContainer}>
                     <div
                         className={styles.loadingSkeleton}
@@ -119,6 +120,7 @@ const Restaurant = () => {
         return (
             <div className={styles.restaurantContainer}>
                 <HeaderComponent />
+                <Sidebar />
                 <div className={styles.restaurantContent}>
                     <div className={styles.errorContainer}>
                         <h1 className={styles.errorTitle}>
@@ -142,6 +144,7 @@ const Restaurant = () => {
         return (
             <div className={styles.restaurantContainer}>
                 <HeaderComponent />
+                <Sidebar />
                 <div className={styles.restaurantContent}>
                     <div className={styles.errorContainer}>
                         <h1 className={styles.errorTitle}>
@@ -169,6 +172,7 @@ const Restaurant = () => {
     return (
         <div className={styles.restaurantContainer}>
             <HeaderComponent />
+            <Sidebar />
             <button className={styles.backButton} onClick={() => navigate('/')}>
                 <Icon icon="mdi:arrow-left" className={styles.backIcon} />
                 {t('views.restaurant.back')}
@@ -187,11 +191,6 @@ const Restaurant = () => {
                         <h1 className={styles.restaurantTitle}>
                             {restaurant.name}
                         </h1>
-                        <p className={styles.restaurantSubtitle}>
-                            {restaurant.cuisines
-                                .map((c) => c.name)
-                                .join(', ') || t('views.restaurant.noCuisines')}
-                        </p>
                     </div>
                     <button
                         className={styles.favoriteButton}

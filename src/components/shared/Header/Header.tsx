@@ -1,4 +1,4 @@
-import { Button, Group, Header, Input } from 'react-aria-components'
+import { Button, Group, Header } from 'react-aria-components'
 import { Icon } from '@iconify/react'
 import headerStyles from './Header.module.css'
 import { useTranslation } from 'react-i18next'
@@ -24,20 +24,6 @@ const HeaderComponent = () => {
                 aria-label={t('components.header.ariaLabel.searchInput')}
                 className={headerStyles.header__searchbar_group}
             >
-                <Group className={headerStyles.header__searchbar}>
-                    <Icon
-                        className={headerStyles.header__searchbar_icon}
-                        icon="mdi:magnify"
-                        width="36"
-                        height="36"
-                        aria-hidden="true"
-                    />
-                    <Input
-                        className={headerStyles.header__searchbar_input}
-                        placeholder={t('components.header.placeholder')}
-                        aria-placeholder={t('components.header.placeholder')}
-                    />
-                </Group>
                 <Button
                     className={headerStyles.header__toggle}
                     aria-label={t(
