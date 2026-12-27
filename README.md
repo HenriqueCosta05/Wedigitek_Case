@@ -1,100 +1,50 @@
-# WeDigitek Case
+<h1 align="center">WeDigitek Case</h1>
+<h3 align="center">Restaurant listing app built for a WeDigitek technical challenge</h3>
 
-Este projeto é uma aplicação web para gerenciamento e visualização de restaurantes, desenvolvida com React, TypeScript e Vite. Ele oferece uma experiência moderna, responsiva e acessível, com suporte a internacionalização (i18n), gerenciamento de estado eficiente e integração com uma API externa.
+<p align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/React_Aria-E1251B?style=for-the-badge" alt="React Aria" />
+  <img src="https://img.shields.io/badge/i18next-26A69A?style=for-the-badge&logo=i18next&logoColor=white" alt="i18next" />
+  <img src="https://img.shields.io/badge/License-MIT-1E40AF?style=for-the-badge" alt="License MIT" />
+</p>
 
-## Funcionalidades
+A web app that lists restaurants from an external API, built as a job technical challenge.
 
-- Listagem de restaurantes com rolagem infinita (infinite scroll)
-- Visualização detalhada de cada restaurante
-- Favoritar e desfavoritar restaurantes (persistência em localStorage)
-- Suporte a múltiplos idiomas (Português, Inglês, Espanhol)
-- Interface responsiva e acessível (ARIA)
-- Gerenciamento global de estado com Context API
-- Loader e feedbacks de carregamento/erro
-- Sidebar com seleção de idioma e navegação
-- Código padronizado com ESLint, Prettier e Husky
+## Features
 
-## Tecnologias Utilizadas
+- Restaurant list with infinite scroll and a detail view
+- Favourites, saved in `localStorage`
+- Portuguese (pt-BR), English (en-US) and Spanish, switched from the sidebar
+- Loading and error feedback, ARIA-based components
 
-- [React](https://react.dev/)
-- [TypeScript](https://www.typescriptlang.org/)
-- [Vite](https://vitejs.dev/)
-- [React Aria Components](https://react-spectrum.adobe.com/react-aria/)
-- [React Router](https://reactrouter.com/)
-- [i18next](https://www.i18next.com/)
-- [Axios](https://axios-http.com/)
-- [ESLint](https://eslint.org/)
-- [Prettier](https://prettier.io/)
-- [Husky](https://typicode.github.io/husky/)
+## How it works
 
-## Como rodar o projeto
-
-1. **Clone o repositório:**
-
-   ```sh
-   git clone https://github.com/HenriqueCosta05/Wedigitek_Case.git
-   cd Wedigitek_Case
-   ```
-
-2. **Instale as dependências:**
-
-   ```sh
-   yarn
-   ```
-
-3. **Inicie o servidor de desenvolvimento:**
-
-   ```sh
-   yarn dev
-   ```
-
-4. **Acesse no navegador:**
-
-   ```
-   http://localhost:5173
-   ```
-
-## Scripts Disponíveis
-
-- `dev` — Inicia o servidor de desenvolvimento
-- `build` — Gera a build de produção
-- `preview` — Visualiza a build de produção localmente
-- `lint` — Executa o ESLint
-- `lint:fix` — Corrige problemas de lint automaticamente
-- `prettier` — Formata o código com Prettier
-
-## Estrutura do Projeto
+![Views use hooks and context, which call services that request the API; favourites go to localStorage](.github/assets/data-flow.svg)
 
 ```
-├── src/
-│   ├── components/         # Componentes reutilizáveis
-│   ├── hooks/              # Hooks customizados
-│   ├── providers/          # Providers de contexto
-│   ├── services/           # Serviços de API
-│   ├── views/              # Telas principais (Home, Restaurant)
-│   ├── @types/             # Tipos TypeScript globais
-│   ├── i18n/               # Configuração de internacionalização
-│   └── app.tsx             # Componente principal da aplicação
-├── public/messages/        # Arquivos de tradução (i18n)
-├── package.json
-├── vite.config.ts
-└── ...
+src/
+  components/   reusable components
+  hooks/        custom hooks
+  providers/    context providers
+  services/     API access
+  views/        Home and Restaurant screens
+  i18n/         internationalisation setup
+public/messages/  translation files
 ```
 
-## Internacionalização
+## Running locally
 
-O projeto suporta os idiomas:
+```sh
+git clone https://github.com/HenriqueCosta05/Wedigitek_Case.git
+cd Wedigitek_Case
+yarn
+yarn dev        # http://localhost:5173
+```
 
-- Português (pt-BR)
-- Inglês (en-US)
-- Espanhol (es-ES)
+Other scripts: `yarn build`, `yarn preview`, `yarn lint`, `yarn lint:fix`, `yarn prettier`. There are no automated tests.
 
-Você pode trocar o idioma pelo menu lateral (Sidebar).
-
-## Licença
+## License
 
 MIT © Henrique Costa
-
----
-
-> Projeto desenvolvido para o desafio técnico da WeDigitek.
